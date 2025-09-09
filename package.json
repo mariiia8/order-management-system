@@ -1,0 +1,20 @@
+{
+  "name": "order-management-system",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "start": "node cli.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "inquirer": "^12.9.4"
+  },
+  "devDependencies": {
+    "jest": "^30.1.3"
+  }
+}
